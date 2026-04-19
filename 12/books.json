@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1",
+    "title": "Đắc Nhân Tâm",
+    "author": "Dale Carnegie",
+    "price": 86000,
+    "imageURL": "https://picsum.photos/seed/book1/400/600",
+    "category": "Kỹ năng sống"
+  },
+  {
+    "id": "2",
+    "title": "Nhà Giả Kim",
+    "author": "Paulo Coelho",
+    "price": 79000,
+    "imageURL": "https://picsum.photos/seed/book2/400/600",
+    "category": "Văn học"
+  },
+  {
+    "id": "3",
+    "title": "Sapiens: Lược Sử Loài Người",
+    "author": "Yuval Noah Harari",
+    "price": 185000,
+    "imageURL": "https://picsum.photos/seed/book3/400/600",
+    "category": "Lịch sử"
+  },
+  {
+    "id": "4",
+    "title": "Cha Giàu Cha Nghèo",
+    "author": "Robert Kiyosaki",
+    "price": 95000,
+    "imageURL": "https://picsum.photos/seed/book4/400/600",
+    "category": "Kinh doanh"
+  },
+  {
+    "id": "5",
+    "title": "Tôi Thấy Hoa Vàng Trên Cỏ Xanh",
+    "author": "Nguyễn Nhật Ánh",
+    "price": 115000,
+    "imageURL": "https://picsum.photos/seed/book5/400/600",
+    "category": "Văn học Việt Nam"
+  },
+  {
+    "id": "6",
+    "title": "Atomic Habits - Thay Đổi Tí Hon, Hiệu Quả Bất Ngờ",
+    "author": "James Clear",
+    "price": 145000,
+    "imageURL": "https://picsum.photos/seed/book6/400/600",
+    "category": "Phát triển bản thân"
+  },
+  {
+    "id": "7",
+    "title": "Lối Sống Tối Giản Của Người Nhật",
+    "author": "Sasaki Fumio",
+    "price": 82000,
+    "imageURL": "https://picsum.photos/seed/book7/400/600",
+    "category": "Kỹ năng sống"
+  },
+  {
+    "id": "8",
+    "title": "Tâm Lý Học Về Tiền",
+    "author": "Morgan Housel",
+    "price": 128000,
+    "imageURL": "https://picsum.photos/seed/book8/400/600",
+    "category": "Tài chính"
+  },
+  {
+    "id": "9",
+    "title": "Harry Potter và Hòn Đá Phù Thủy",
+    "author": "J.K. Rowling",
+    "price": 155000,
+    "imageURL": "https://picsum.photos/seed/book9/400/600",
+    "category": "Viễn tưởng"
+  },
+  {
+    "id": "10",
+    "title": "Suối Nguồn",
+    "author": "Ayn Rand",
+    "price": 245000,
+    "imageURL": "https://picsum.photos/seed/book10/400/600",
+    "category": "Kinh điển"
+  }
+]
